@@ -15,4 +15,8 @@ On Windows Machine find where ADB is located:
 * Type "adb" to make sure adb command is working
 * From there follow instructions in the following link https://stackoverflow.com/questions/24663246/use-adb-over-tcpip-in-android-studio .
 
+To log messages and view messages to be viewable in Android studio follow the following instructions:
+
+https://developer.android.com/studio/debug/am-logcat.html
+
 
